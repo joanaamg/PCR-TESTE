@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Stats</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/geral.css">
+    <link rel="stylesheet" href="/VIEW/navBar.css">
+    <link rel="stylesheet" href="../STATS/statsStyle.css">
+</head>
+<body>
+
+<div class="stats-box">
+  <h3>Últimos 5 Jogos</h3>
+  <div class="last-results" id="lastResults"></div>
+</div>
+
+<div class="stats-box">
+  <h3>Vitórias vs Derrotas</h3>
+  <canvas id="winLossChart" width="200" height="200"></canvas>
+</div>
+
+<div class="stats-box">
+  <h3>Golos por Jogo</h3>
+  <canvas id="goalsChart" width="400" height="200"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../STATS/stats.js"></script>
+
+
+<div id="navbar-placeholder"></div>
+
+<script>
+fetch("/VIEW/navBar.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("navbar-placeholder").innerHTML = data;
+
+    const statsBtn = document.getElementById("nav-stats");
+    if (statsBtn) {
+      statsBtn.classList.add("active");
+    }
+  });
+</script>
+
+
+
+
+</body>

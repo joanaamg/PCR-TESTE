@@ -1,0 +1,17 @@
+C:.
+│   geral.css
+│
+├───geral
+│       calendar.png
+│       jogador.jpg
+│       stats.jpg
+│
+└───VIEW
+    │   navBar.css
+    │   navBar.html
+    │   navbar.js
+    │
+    └───JOGADORES
+            jogadores.html
+            jogadores.js
+            style.css

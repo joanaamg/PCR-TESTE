@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Calendário</title>
+
+  <link rel="stylesheet" href="/geral.css">
+  <link rel="stylesheet" href="/VIEW/navBar.css">
+  <link rel="stylesheet" href="/VIEW/CALENDAR/CalendarStyle.css">
+</head>
+
+<body>
+
+<section id="calendar">
+
+    <div class="search-container">
+        <input type="text" id="searchGame" placeholder="Procurar Equipa ou Pavilhão...">
+    </div>
+
+    <div id="gamesContainer"></div>
+
+</section>
+<section id="calendar">
+
+  <div id="gamesContainer"></div>
+
+</section>
+
+<div id="navbar-placeholder"></div>
+
+<script src="Calendar.js"></script>
+
+<script>
+fetch("/VIEW/navBar.html")
+  .then(r => r.text())
+  .then(data => {
+    document.getElementById("navbar-placeholder").innerHTML = data;
+    document.getElementById("nav-calendar")?.classList.add("active");
+  });
+</script>
+
+</body>
+</html>

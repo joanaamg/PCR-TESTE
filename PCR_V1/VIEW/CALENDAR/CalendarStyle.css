@@ -1,0 +1,81 @@
+#calendar {
+  padding: 10px;
+}
+
+.game-card {
+  background: white;
+  border-radius: 20px;
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+
+.game-card.next-game {
+  border: 2px solid white;
+
+  box-shadow:
+    0 0 0 3px var(--gold),
+    0 6px 18px rgba(0,0,0,0.12);
+}
+
+.game-time {
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.game-teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.team {
+  width: 40%;
+  text-align: center;
+  font-weight: 600;
+}
+
+.score {
+  font-weight: bold;
+  font-size: 15px;
+  color: var(--red);
+}
+
+.game-location {
+  text-align: center;
+  font-size: 12px;
+  color: gray;
+  margin-top: 6px;
+}
+
+/* jogos passados */
+.game-card.past {
+  opacity: 0.6;
+}
+
+/* SEARCH */
+.search-container {
+  margin-bottom: 25px;
+}
+
+#searchGame {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  font-size: 14px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 10px;
+  font-weight: bold;
+  color: #8a8a8a;
+  margin: 20px 0 15px 0;
+  letter-spacing: 0.5px;
+}

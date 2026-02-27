@@ -1,0 +1,116 @@
+#navBar {
+  width: 200px;
+  height: 60px;
+  background-color: var(--white);
+  border-radius: 40px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.30);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+
+  /* FIXAR NO FUNDO */
+  position: fixed;
+  bottom: 80px; /* distância do fundo da tela */
+  left: 50%;     /* centraliza horizontalmente */
+  transform: translateX(-50%); /* centralização perfeita */
+  z-index: 1000; /* garante que fique acima de outros elementos */
+}
+
+#navBar.hidden {
+  transform: translate(-50%, 120%);
+  opacity: 0;
+}
+
+.content {
+  list-style: none;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 0;
+  margin: 0;
+}
+
+.line {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.icons {
+  filter: invert(0);
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+
+.line.red:hover {
+  background-color: var(--red);
+}
+
+.line.green:hover {
+  background-color: var(--green);
+}
+
+.line.blue:hover {
+  background-color: var(--blue);
+}
+
+
+.line:hover .icons {
+  transform: scale(1.1);
+}
+
+
+/*INVERTE OS ICONS*/
+.line:hover .icons {
+  filter: invert(1);
+}
+
+.line.active {
+  transform: scale(1.1); 
+}
+
+.line.active .icons {
+  filter: invert(1); 
+  transform: none;  
+}
+
+.line.red.active {
+  background-color: var(--red);
+}
+
+.line.green.active {
+  background-color: var(--green);
+}
+
+.line.blue.active {
+  background-color: var(--blue);
+}
+
+
+.line.line.red:hover.active { background-color: var(--red); }
+.line.line.green:hover.active { background-color: var(--green); }
+.line.line.blue:hover.active { background-color: var(--blue); }
+
+#navBar {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  position: fixed;
+  bottom: 80px; 
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+#navBar.hidden {
+  transform: translate(-50%, 200%); /* envia para fora da tela */
+  opacity: 0;
+}

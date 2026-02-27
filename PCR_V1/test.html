@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+  const url = "https://resultados.fpf.pt/Team/TeamCompetitions?teamId=39746&seasonId=105"
+  const proxy = "https://api.allorigins.win/get?url=" + encodeURIComponent(url)
+
+  fetch(proxy)
+    .then(r => r.json())
+    .then(d => console.log(d.contents.slice(0, 500)))
+    .catch(e => console.log("erro:", e.message))
+</script>
+</body>
+</html>

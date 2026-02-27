@@ -1,0 +1,30 @@
+:root {
+    --red: #D00000; 
+    --green: #55a630;
+    --gold: #daa520;
+    --blue: #1e6091;
+    --grey: #d8dbe2;
+
+    --white: #ffffff;
+    --black: #000000;
+
+    --radius: 20px;
+
+    --shadow-light: 0 4px 20px rgba(0,0,0,0.04);
+    --shadow-hover: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f5f6fa;
+  background-color: var(--grey);
+  color: #1c1c1c;
+  margin: 0;
+  padding: 20px;
+}

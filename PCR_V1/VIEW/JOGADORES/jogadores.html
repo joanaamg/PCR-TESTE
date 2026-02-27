@@ -1,0 +1,83 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jogadores</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/geral.css">
+    <link rel="stylesheet" href="/VIEW/navBar.css">
+    <link rel="stylesheet" href="../JOGADORES/jogadores.css">
+
+
+</head>
+
+<body>
+
+<section id="jogadores">
+
+  <!-- SEARCH -->
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Procurar jogador...">
+  </div>
+
+  <!-- CARDS DESLIZÁVEIS -->
+<div class="carousel">
+  <button class="carousel-btn prev">‹</button>
+
+  <div class="carousel-track">
+    <div class="highlight-card" id="melhorMarcador"></div>
+    <div class="highlight-card" id="totalGolos"></div>
+  </div>
+
+  <button class="carousel-btn next">›</button>
+</div>
+
+  <!-- FILTROS -->
+  <div class="filters">
+  <button class="filter active" data-filter="todos">Tudo</button>
+  <button class="filter" data-filter="golos">Golos</button>
+  <button class="filter" data-filter="numero">Nº Camisola</button>
+  </div>
+
+  <!-- LISTA -->
+  <div class="table-header">
+    <div>Nome</div>
+    <div style="text-align:center;">Número</div>
+    <div style="text-align:center;">Nº Golos</div>
+
+  </div>
+  <div id="listaJogadores"></div>
+
+</section>
+
+
+
+<div id="navbar-placeholder"></div>
+
+
+<script src="../JOGADORES/jogadores.js"></script>
+
+<script>
+fetch("/VIEW/navBar.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("navbar-placeholder").innerHTML = data;
+
+    const jogadoresBtn = document.getElementById("nav-jogadores");
+    if (jogadoresBtn) {
+      jogadoresBtn.classList.add("active");
+    }
+  });
+</script>
+
+
+
+
+</body>
